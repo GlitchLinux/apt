@@ -34,33 +34,45 @@ if [[ $EUID -ne 0 ]]; then
     exit 1
 fi
 
+# Ensure gpg is available (needed to dearmor the key)
+if ! command -v gpg >/dev/null 2>&1; then
+    print_info "gpg not found, installing gnupg..."
+    apt-get update -qq
+    apt-get install -y gnupg
+fi
+
 echo "════════════════════════════════════════════════════════"
 echo "  Glitch Linux APT Repository Setup"
 echo "════════════════════════════════════════════════════════"
 echo ""
 
-# Step 1: Download GPG key
-print_info "Downloading GPG public key..."
-if ! curl -fsSL "$KEY_URL" -o "$KEY_PATH"; then
+# Step 1: Download GPG key and dearmor it into the keyring
+# The published KEY.gpg is ASCII-armored. A [signed-by=...] keyring must be
+# in binary (dearmored) form, otherwise apt/gpgv fails with:
+#   "invalid packet (ctb=2d)" / "keydb_search failed: Invalid packet"
+print_info "Downloading and installing GPG public key..."
+TMP_KEY="$(mktemp)"
+if ! curl -fsSL "$KEY_URL" -o "$TMP_KEY"; then
     print_error "Failed to download GPG key from $KEY_URL"
+    rm -f "$TMP_KEY"
     exit 1
 fi
+
+if ! gpg --dearmor < "$TMP_KEY" > "$KEY_PATH" 2>/dev/null; then
+    print_error "Failed to dearmor GPG key (downloaded file may be corrupt)"
+    rm -f "$TMP_KEY" "$KEY_PATH"
+    exit 1
+fi
+rm -f "$TMP_KEY"
 chmod 644 "$KEY_PATH"
 print_success "GPG key installed to $KEY_PATH"
 echo ""
 
-# Step 2: Verify GPG key exists and is valid
+# Step 2: Verify the installed keyring is a valid binary GPG keyring
 print_info "Verifying GPG key..."
-if ! file "$KEY_PATH" | grep -q "PGP public key"; then
-    print_error "Downloaded file is not a valid GPG key"
-    rm -f "$KEY_PATH"
-    exit 1
-fi
-
-# Extract key fingerprint
 KEY_ID=$(gpg --show-keys --with-colons "$KEY_PATH" 2>/dev/null | grep "^fpr" | cut -d: -f10 | head -1)
 if [ -z "$KEY_ID" ]; then
-    print_error "Could not extract key fingerprint"
+    print_error "Could not read fingerprint from installed keyring"
     rm -f "$KEY_PATH"
     exit 1
 fi

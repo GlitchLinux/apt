@@ -13,7 +13,7 @@ curl -fsSL https://glitchlinux.com/apt/setup.sh | bash
 ### Manual
 ```bash
 # 1. Add GPG key
-curl -fsSL https://glitchlinux.com/apt/KEY.gpg | sudo tee /usr/share/keyrings/glitchlinux-archive-keyring.gpg > /dev/null
+curl -fsSL https://glitchlinux.com/apt/KEY.gpg | gpg --dearmor | sudo tee /usr/share/keyrings/glitchlinux-archive-keyring.gpg > /dev/null
 
 # 2. Add repository
 echo "deb [signed-by=/usr/share/keyrings/glitchlinux-archive-keyring.gpg] https://glitchlinux.com/apt stable main" | sudo tee /etc/apt/sources.list.d/glitchlinux.list
