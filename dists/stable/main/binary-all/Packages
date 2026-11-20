@@ -158,17 +158,17 @@ SHA256: 1dde17700eb70456dc8ce938969de856d00f02d5757324f64607f798d77c9f56
 Description: Video downloader with playlist support
 
 Package: cryptocloud
-Version: 0.1~beta1
+Version: 0.2~beta1
 Architecture: all
 Maintainer: Glitch Linux Repository <repo@glitchlinux.com>
-Installed-Size: 440
+Installed-Size: 452
 Depends: gocryptfs, fuse3, cryptsetup, e2fsprogs, util-linux, sudo, curl, ca-certificates, systemd, python3 (>= 3.9), python3-venv, python3-pip, apache2, ffmpeg, imagemagick, python3-pyqt5, python3-requests, fonts-noto-color-emoji, pkexec | policykit-1
 Recommends: certbot, python3-certbot-apache
-Filename: pool/main/cryptocloud-beta-v0.1-all.deb
-Size: 104412
-MD5sum: 24742bdcb9fbf279653970c710529041
-SHA1: 63c0787552a103669d9fa00d7a44e39e362303bb
-SHA256: 3dff2453f0b097562294ce271c9e80e4cceeeb2bab2ec58ed8b87e68c223fd80
+Filename: pool/main/cryptocloud-beta-v0.2-all.deb
+Size: 107380
+MD5sum: ef020683c01ee60ec0746366b5bb2140
+SHA1: 1c04d35b2c290c83ad9062e66a6442aabc0042cf
+SHA256: ff9c51a4f79b17aad6492c8f898c04f22734004a43717709a233d6a277fdbd08
 Section: utils
 Priority: optional
 Homepage: https://cryptocloud.space
@@ -180,3 +180,28 @@ Description: encrypted media vaults with web and desktop app (beta)
  http://cryptocloud.localhost) or as a web server backend under /var/www.
  .
  Start "CryptoCloud" from the menu after installing to run the setup wizard.
+Package: gdisk-v3.2
+Version: 3.2-0.1
+Architecture: amd64
+Maintainer: Glitch Linux Repository <repo@glitchlinux.com>
+Installed-Size: 41632
+Depends: libc6
+Recommends: grub2-common, git, python3, sudo
+Filename: pool/main/gdisk-v3.2_3.2-0.1_amd64.deb
+Size: 42543232
+MD5sum: ad13e452aad0463d6fc13cd7c0e4fab2
+SHA1: 831f03650b57909d8105b896dcb05a856981080e
+SHA256: 92395889db6584424b059510e384698e014002557494a6744f92ea81be2c2175
+Section: utils
+Priority: optional
+Homepage: https://github.com/GlitchLinux/Gdisk
+Description: Gdisk - GRUB2 multiboot device, image, system kit
+ Gdisk is a GRUB2-centred multiboot USB/disk manager in the same space as
+ Ventoy, GrubFM and Easy2Boot, built for ease of use. It installs CLI, ASCII
+ and GUI installers plus a boot-setup tool and a GRUB2 patcher that can add
+ Gdisk to the host system's boot menu (UEFI chainloader or BIOS configfile).
+ .
+ Installs to /usr/bin/gdisk-v3.2/ with convenience symlinks in /bin:
+ gdisk-boot, gdisk-grub, gdisk-cli, gdisk-ascii and gdisk-gui. Launchers for
+ the GUI and CLI installers are added to the applications menu.
+

@@ -11,7 +11,7 @@ curl -fsSL https://glitchlinux.com/apt/setup.sh | sudo bash
 
 1. **Download and verify GPG key**
 ```bash
-curl -fsSL https://glitchlinux.com/apt/KEY.gpg | gpg --dearmor | sudo tee /usr/share/keyrings/glitchlinux-archive-keyring.gpg > /dev/null
+curl -fsSL https://glitchlinux.com/apt/KEY.gpg | sudo tee /usr/share/keyrings/glitchlinux-archive-keyring.gpg > /dev/null
 ```
 
 2. **Add repository to sources.list**
@@ -78,7 +78,7 @@ PyQt5-based graphical installer for Glitch Linux and Debian-based systems
 ### "GPG key not found" error
 Make sure the key was downloaded correctly:
 ```bash
-curl -fsSL https://glitchlinux.com/apt/KEY.gpg | gpg --show-keys
+curl -fsSL https://glitchlinux.com/apt/KEY.gpg | gpg
 ```
 
 ### "Repository not found" error

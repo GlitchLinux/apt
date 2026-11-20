@@ -4,37 +4,37 @@ Hash: SHA512
 Architectures: amd64 arm64 all
 Codename: glitch-custom
 Components: main
-Date: Thu, 22 Oct 2026 06:39:04 +0000
+Date: Fri, 20 Nov 2026 10:32:13 +0000
 Description: Custom Glitch Linux tools and utilities
 Label: Glitch Linux Custom Repository
 Origin: Glitch Linux
 Suite: stable
 Version: 1.0
 MD5Sum:
- dface42e2467680e476329da1e7f6716             7285 main/binary-all/Packages
- fbe223ba9147f17d727147ce917fb81b             3202 main/binary-all/Packages.gz
+ 3621638f1c185cd1ada728ec5cc33840             8370 main/binary-all/Packages
+ 1b84bb66ee670bef91da3fb70f730382             3658 main/binary-all/Packages.gz
 SHA1:
- 0c8ee69529e2126d43f20529cc2f2fa27a0171f6             7285 main/binary-all/Packages
- 10c9d5e4e38b38106b770b888a64be7422fbb88a             3202 main/binary-all/Packages.gz
+ 1263116dfcb6ea03fbd1e47cdde6dff72bb2d528             8370 main/binary-all/Packages
+ 545dcd6b2e27a8ee3286301df11dca5f6012051f             3658 main/binary-all/Packages.gz
 SHA256:
- c3a864f71211c27bd6138d659fd9b1cdb2656d66bb5aa5050bef287597f041aa             7285 main/binary-all/Packages
- 786df28c4bbc29d97b269d00e4b9d0635443d885856c06bf4db3eb272794444f             3202 main/binary-all/Packages.gz
+ 0b61ae15b610a85b17898eda4fe19ef3822b3a5db0fabd070a102dc2f4f4d73b             8370 main/binary-all/Packages
+ 93aecee2d37692be712b6f1e29c1ca3cf7225aa5e7cce0021bb4b841d1330a3e             3658 main/binary-all/Packages.gz
 SHA512:
- 91ea6dfeb3271d44331bb5d350d96f429634dc943d782c8dacbed04895b52c0fadc4d96e0d47a5c4ee31ca4638e8a2774ccd63157ca909f6d09a23c8b06b9f98             7285 main/binary-all/Packages
- afe6fd9505c00c5267a3d8e40e45373e80fdf28b3b76353e897dd6de56332780ee9b9a1f6cb8bcc7a58db748b913f7c997df367648fcbc4bc35409722dfa27d8             3202 main/binary-all/Packages.gz
+ 0ce56be96a257441a74e1d6165bb1016701583dec17ff62720cf9438187553d7bab504118b65c562b77606963a3eee5d1a6325b1b508d701588267763c15633f             8370 main/binary-all/Packages
+ fb16abcfc0f2395e95021720422eabfe57461f3a4df0da9a24273adeb219ad19ccd7672806478534ae5ddffd4855c4a353c1f5b1dc47f5539cfa12f31619c7cf             3658 main/binary-all/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEW9hadtK0PCDB3eItOVeqb0u+KZwFAmrZr4gACgkQOVeqb0u+
-KZzR2A//YJa1WG+5PdlTVryDjOddMMvsbbgt6QMJrSJagQ18g9DnWJqSx8HsMHcn
-vuWvLJlT0oL0phDPDcqbcoIaZVqn4xEBx34IHFh19gmcKilN6xclCFCGzT49zusJ
-4i+LMhTyN8bgvsbeITmnhSsBkrWG+4HA9NqPmlTce1Jv9fW7aChoZ3R1U/Z/976Z
-P2y/RJuCAz0VdDBcAF9KlzYNqK/EvrALVnlqjeF6MTC8G2ycV2quFbJa93GmOJrz
-W18hR2ePBoFLTTs76uAEpTUtYXQlbUhO2qs8rH2w60dBbdRC8Eulk2AbP2rNdg/B
-zWz4FC7CRkCRK0UYB7399UgDHntBMoAP8c6vj5mt0UPDamP4D9MRBXSxCcJSsf2K
-6dz1Y3i/nUZtlsyFhNwYySg1aeYlj7qpQCmXkXIpIh3DC95118EOwryic3AJ5RkX
-cPNBJxsLHHzjWOJKSwgYepmr3yCrRWKRv+szg5vwmUCwO71O2t4U7qDMOnhMycfY
-wTadawW6sDFYuZNcjs2W9WRsdqZZ0e8LfoTblO5vp6UX9x0sP7cY+28W/IKMoSVm
-+xVf7XIVVIlRoUFutYe3z3rN6RkTE2p350qTlDw/Sf2JNNtR++MUdxqGsQTi/3CX
-PePJ0d5+eQ9BIjRI4UxO/HwhbpnxyZEc86rTZQ613S82WkkFMuk=
-=CV8k
+iQIzBAEBCgAdFiEEW9hadtK0PCDB3eItOVeqb0u+KZwFAmsAIa4ACgkQOVeqb0u+
+KZydXw/+OqqHnA6xqpSjUBkSFYFdUe1Pv2QFA+BJL7E9nlAZgsZSdQsDyQb77Dnt
+WSC3zikODVG83W9MGsLy+TqalzAoe69fBcrMT0OrK4JXafwJyf5pSDSVaWhYT5X6
+47pNe11I15E60hL1l1ZkFeRAAZMZaeH12Aao5rrwcoNMFW/Li7VwGmxpcno0Q4OC
+QCCO99+eblI+v4lHhi2Wntl1AsjbqABZYU3G1QhHyPYY5KxUOn9XjQ+BDE6PGMFd
+71UXJxpglS2KQpqz2/OfALdhkWZ3n6oMOwoVDnI49WQRTdk32qhq1A9UXzZtVGu6
+BVDOR73CATOGnitqxki6RDq3AlfQ/2mElnZXQxjfBKI0vB2EksjXQH3DizJ5BGE9
+JX38JC0FhAxFuHp8u2y20pNViYgejJmxyoGnMbBsQATdwrNHAP1yl60npjf+H8R+
+98Bb1/oDea6CeQmKkzyDD5/RhECZzGyRNkclGabg/Yk8NsLPcgJbvnuCpxqdKjDj
+uMnFesoyQDFfLaaB+P+/B8F52GLN5SHjgt0UEP0RmcYh5c0n0Ds3grN9+NZUMZsu
+XxOOmFjC/dL66alt07HMlp0eJDDTiqNHZ6SyUHRgbgKg7hh9oz+E4DlL+5unYHnJ
+05YOXD5W8jwXEEeZ91neZHyRawxXEKy8zdYNzKTVpHYUOBCplQw=
+=q8MF
 -----END PGP SIGNATURE-----
