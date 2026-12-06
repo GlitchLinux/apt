@@ -4,41 +4,38 @@ Hash: SHA512
 Architectures: amd64 arm64 all
 Codename: glitch-custom
 Components: main
-Date: Sat, 21 Nov 2026 12:10:06 +0000
+Date: Sun, 06 Dec 2026 05:51:49 +0000
 Description: Custom Glitch Linux tools and utilities
 Label: Glitch Linux Custom Repository
 Origin: Glitch Linux
 Suite: stable
 Version: 1.0
 MD5Sum:
- a5ecad04415d16b83d46a419dc5b6861              247 Release
- 1f924fb22f66bae1bd1effb1f47e5050            13358 main/binary-all/Packages
- 425d422314f75e16d03ae126830be3f3             4951 main/binary-all/Packages.gz
+ b7a4259affc144c4676384a07837a92a 13536 main/binary-all/Packages
+ b16bc59c58f14c26284fd434542d5abc 5023 main/binary-all/Packages.gz
 SHA1:
- a642110529c46cab535364bd317db649b81d2ec9              247 Release
- b617cd9091eb0a66acae016207a1de032f3e5e6b            13358 main/binary-all/Packages
- affb53d13487b756468eb55482d5984be9fef1ef             4951 main/binary-all/Packages.gz
+ 489ae0cfbe7657406f3126f05eaecb7969852ff1 13536 main/binary-all/Packages
+ 76fd8c5340fd283af2a3226af4df278f295b4e99 5023 main/binary-all/Packages.gz
 SHA256:
- 58716b23b8709da996b91024d4983d975eef58066d60e65f90ada0236c7e1080              247 Release
- 320be7db620d48d5dd6abec5a581ee3185709a0f40f0612bf8d5e9bbbeb21630            13358 main/binary-all/Packages
- a30c6c8e4a95a1e4ef415b46bd5c69f82b3cde3b2ce951e876331a37cfeca1bb             4951 main/binary-all/Packages.gz
+ 0d9f704c545bf04f5b3061ab82646bb3b5e4c181e663207b0502d332b97ae324 13536 main/binary-all/Packages
+ e7868e063a48bc7605401063ac3b8c89c402447089cb001e3f8aa937738b0477 5023 main/binary-all/Packages.gz
 SHA512:
- 916ef164f3b1edc2d0426ef0e3e422a6d28496bde1c2ee26abdf349b74b48e551b9df7f449668e0f9c76face104bb124e8e63a348f3c8c74876e1651d741b08d              247 Release
- b0281df3c055c69dd0b443347ebde21b640b17f219b527da049a95e4277a0d42fa7c4529b90d48921e2c3780885e5a72b5e2439df29cdf11df9e2b1c9d0a0c1c            13358 main/binary-all/Packages
- 4a67e0fc986e317c622a96b01293480154a6ead8e518ede6160251e71b86184bcec671d376d97e188fdd8d3821f8a33a6caed364cc0bee5a204310b86bf0bd9a             4951 main/binary-all/Packages.gz
+ 1126a1d640ccf8a10bb8c580a8693bcf469d43b74818494ed3faf535682e65ad6fa04557c8d7d6cadabca57114e9e6627d5a4cf61ee56dd48a71f9ce6548df26 13536 main/binary-all/Packages
+ df29589c082b29cbef3c5b34e8b1f63eec889634c85c986f8960c923d1e37b477e0a9f413b485a182ed514ccdb1b5b3327bfc7c2c21ba08128850f7646b708a4 5023 main/binary-all/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEW9hadtK0PCDB3eItOVeqb0u+KZwFAmsBiwoACgkQOVeqb0u+
-KZye5A/6A7PtdblVRoglsMIMZ8QQGKBhGGxE8CHC4uvff2tWQ7nKGp2bqkro9xHU
-cONJNyhvKscNGyWAD8YQQSzKs3L1VbthX2TZiyYDjR9byhY/DJpXieDzK5QlECUI
-gsmivDFKiYKj3SGEx9pDvjPM+dtQNZX/nBC/C6xpRFxVhQNFReidHEbC3m0sYB7X
-OC8CPkWeUSdXhZepICEPTShPArLnKODoPhA4P6HIroJ2vbxfWCURbS8IBaTphKNn
-4PorPlui6Ldt2paJc2y7cCeRjblVTX5P1w4HThxd1uf4Q/OxK+Lh3sUar3plD41Z
-HGLtvpr+eBvOmRK1PN6YjhGsiwoB8M3nf8xZhmqEcYLocRoRMfxIfTZZ1S8y+BIG
-BpUmI20ra0AKJjGHFHpYjobSUo3ZbNXJsM6zGTVXiGCHJHXB+9cODgZy0pkObeN0
-HZ0LkUUa7e37BatmG2BDuJ7WhJbomSOthyjXak0iJU+AMS0IZY9Q/VMvi88sMVPk
-rYWjEbJ3O5oQhNCjgLqhdrZ0vh0MHSroI9IihnOzdwf+vjYKkw+GUngamC7jOQC4
-mjDcKwz0WAeQAjPnvG45KFZKLlkXst35qJjYkDwJ+vMin6q6VdWVTdcvohRl3eP9
-7F5kR0l+B1TYAG496BjabrsHQo9PQxWqKxkcK7IkrRdnRbu7VrI=
-=DebK
+iQJJBAEBCgAzFiEEW9hadtK0PCDB3eItOVeqb0u+KZwFAmsU9/YVHHJlcG9AZ2xp
+dGNobGludXguY29tAAoJEDlXqm9LvimcZbkP/0FL9dpfJBSUDR3fNqVUEvTipRa2
+ZpvdmoPy1vHsRsXU33R7JKRvGHnFufdVuQHf/PY3KMiVarAMosQaWDydp8Xthtn1
+tzo2I8OfTWYBhRG4QFTRs47nmbgMKu2qXLdOomb1vr2bqvfHK/4iNN55CZ7oam9w
+LRJ5VzNzsy9bjeafDHzlG2D+UOGuRWlVL2FPd8F1Yvx/eT9EmGidrsXYBS+R71nI
+nwF8oGVMBptl9e9/wkmsj1iN0IK8R1gyw7qSCgt/8hYnItXTgjjrvHmHvajGd/Ij
+PrqQVauGAF8JHeeQsMv+UiM1zgRLkVoNYXOOhMjZcD0zultJlm7tbgcf2WjaN4GL
+4z/h4iqjMxUacIZUiq3D8s1/KFxtiuMEQhnMAYB6oXx0y2oExNQTr9bUehUCOXBY
+7Uak+ClLaZsYFU/fx90GKygOutNPM7YBgNdH07eyp8pmyay6HfNiZP7eXa4vwz7q
+FLAAC4fVa+nLOHX3wAVLGl7lny9DfAgqmemx/ydNSYRnzPUzd7T1yw7+JqH/9hGG
+n1+bPV+8Oj6ZPi88Nmj0YFuyjcXKG9UZxLLr2kwX9oSM5xRAE3/qtMPpCL3Thk/e
+gYRWzSoyOL64W6WQUSvFEtECeFXNKuddzNCBKsLtOO1I88EM0TPsizwoSDwz9u8/
+f9fYWnpamu7uBY0z
+=Llp7
 -----END PGP SIGNATURE-----
