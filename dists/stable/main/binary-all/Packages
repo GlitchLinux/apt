@@ -25,6 +25,54 @@ Description: Glitch Linux custom Calamares configuration
  installer. It replaces the default Debian Calamares settings with Glitch-optimized
  partitioning, bootloader, and UI settings.
 
+Package: cryptocloud
+Version: 0.1~beta1
+Architecture: all
+Maintainer: Glitch Linux Repository <repo@glitchlinux.com>
+Installed-Size: 440
+Depends: gocryptfs, fuse3, cryptsetup, e2fsprogs, util-linux, sudo, curl, ca-certificates, systemd, python3 (>= 3.9), python3-venv, python3-pip, apache2, ffmpeg, imagemagick, python3-pyqt5, python3-requests, fonts-noto-color-emoji, pkexec | policykit-1
+Recommends: certbot, python3-certbot-apache
+Filename: pool/main/cryptocloud-beta-v0.1-all.deb
+Size: 104412
+MD5sum: 24742bdcb9fbf279653970c710529041
+SHA1: 63c0787552a103669d9fa00d7a44e39e362303bb
+SHA256: 3dff2453f0b097562294ce271c9e80e4cceeeb2bab2ec58ed8b87e68c223fd80
+Section: utils
+Priority: optional
+Homepage: https://cryptocloud.space
+Description: encrypted media vaults with web and desktop app (beta)
+ CryptoCloud stores photos, videos and files in individual LUKS2 vault
+ images inside a gocryptfs master storage. It provides a mobile-friendly
+ web app and a PyQt5 desktop app with a first-run wizard for offline use
+ (local folder, external disk or loop device, reachable at
+ http://cryptocloud.localhost) or as a web server backend under /var/www.
+ .
+ Start "CryptoCloud" from the menu after installing to run the setup wizard.
+
+Package: cryptocloud
+Version: 0.2~beta1
+Architecture: all
+Maintainer: Glitch Linux Repository <repo@glitchlinux.com>
+Installed-Size: 452
+Depends: gocryptfs, fuse3, cryptsetup, e2fsprogs, util-linux, sudo, curl, ca-certificates, systemd, python3 (>= 3.9), python3-venv, python3-pip, apache2, ffmpeg, imagemagick, python3-pyqt5, python3-requests, fonts-noto-color-emoji, pkexec | policykit-1
+Recommends: certbot, python3-certbot-apache
+Filename: pool/main/cryptocloud-beta-v0.2-all.deb
+Size: 107380
+MD5sum: ef020683c01ee60ec0746366b5bb2140
+SHA1: 1c04d35b2c290c83ad9062e66a6442aabc0042cf
+SHA256: ff9c51a4f79b17aad6492c8f898c04f22734004a43717709a233d6a277fdbd08
+Section: utils
+Priority: optional
+Homepage: https://cryptocloud.space
+Description: encrypted media vaults with web and desktop app (beta)
+ CryptoCloud stores photos, videos and files in individual LUKS2 vault
+ images inside a gocryptfs master storage. It provides a mobile-friendly
+ web app and a PyQt5 desktop app with a first-run wizard for offline use
+ (local folder, external disk or loop device, reachable at
+ http://cryptocloud.localhost) or as a web server backend under /var/www.
+ .
+ Start "CryptoCloud" from the menu after installing to run the setup wizard.
+
 Package: firefox-isolated
 Version: 3.0-2
 Architecture: all
@@ -45,6 +93,31 @@ Description: Isolated non-persistent Firefox nightly launcher (PyQt5)
  isolated, non-persistent session under /tmp. No history, cookies,
  downloads or passwords persist. PyQt5 GUI with download progress
  and session management controls.
+
+Package: gdisk-v3.2
+Version: 3.2-0.2
+Architecture: amd64
+Maintainer: Glitch Linux Repository <repo@glitchlinux.com>
+Installed-Size: 41632
+Depends: libc6, parted, dosfstools, rsync, binutils, xz-utils, fdisk, e2fsprogs, cryptsetup-bin, dmsetup, git, python3, sudo, tar, sed, grep, mount, util-linux, coreutils
+Recommends: grub2-common, grub-pc-bin, kpartx, ntfs-3g, exfatprogs
+Filename: pool/main/gdisk-v3.2_3.2-0.2_amd64.deb
+Size: 42543236
+MD5sum: 50aa0ab2f0ea6d994a2861a086bc7517
+SHA1: 4a77ed1f26be101825f3414b2675aa0abf7bbd8c
+SHA256: 1c78bcc22fba446f5e9f3605d68abbcc8d5a72d8bec1f86637832a4a3d4bbf1c
+Section: utils
+Priority: optional
+Homepage: https://github.com/GlitchLinux/Gdisk
+Description: Gdisk - GRUB2 multiboot device, image, system kit
+ Gdisk is a GRUB2-centred multiboot USB/disk manager in the same space as
+ Ventoy, GrubFM and Easy2Boot, built for ease of use. It installs CLI, ASCII
+ and GUI installers plus a boot-setup tool and a GRUB2 patcher that can add
+ Gdisk to the host system's boot menu (UEFI chainloader or BIOS configfile).
+ .
+ Installs to /usr/bin/gdisk-v3.2/ with convenience symlinks in /bin:
+ gdisk-boot, gdisk-grub, gdisk-cli, gdisk-ascii and gdisk-gui. Launchers for
+ the GUI and CLI installers are added to the applications menu.
 
 Package: gfetch
 Version: 1.0
@@ -77,6 +150,22 @@ Description: Glitch Linux Live Boot Persistence Utility (PyQt5)
  plain ext4 persistence partitions and loop images.
 
 Package: glitchinstall
+Version: 1.0-amd64
+Architecture: amd64
+Maintainer: Marcus <marcus@glitchlinux.com>
+Depends: python3, python3-tk, util-linux, e2fsprogs, parted, grub2-common, dosfstools, mtools, efibootmgr, cryptsetup, cryptsetup-initramfs, lvm2, dmsetup
+Filename: pool/main/glitchinstall-1.0.deb
+Size: 121568
+MD5sum: 4b5114ba893fc8d94f7963618d1738ec
+SHA1: a52b9e0d1ba19ce8a42836a71d973c889b83c045
+SHA256: c8407acc4eb07b499d0547ad79e44bbb432c2528d869b59f0b934c990694263d
+Homepage: https://github.com/GlitchLinux/Glitch-Installer
+Description: System Installer for gLiTcH Linux
+ Glitch Installer is a PyQt5-based graphical installer for deploying gLiTcH Linux
+ and other Debian-based systems to disk. It provides partition management, bootloader
+ installation, LUKS encryption support, and full system setup.
+
+Package: glitchinstall
 Version: 2.0-1
 Architecture: all
 Maintainer: GlitchLinux <admin@glitchlinux.com>
@@ -96,6 +185,29 @@ Description: Glitch Linux GUI Installer (PyQt5)
  (ext2/ext4/btrfs/xfs/f2fs/fat) and GRUB installation for
  both UEFI and BIOS systems.
 
+Package: l3afpad-remaster
+Version: 0.8.18.1.11-remaster2026.0.5
+Architecture: amd64
+Maintainer: Paulo Roberto Alves de Oliveira (aka kretcheu) <kretcheu@gmail.com>
+Installed-Size: 1259
+Depends: libc6 (>= 2.34), libcairo2 (>= 1.4.10), libglib2.0-0t64 (>= 2.76.0), libgtk-3-0t64 (>= 3.16.2), libgtksourceview-4-0 (>= 2.91.4), libjson-glib-1.0-0 (>= 1.5.2), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0)
+Conflicts: l3afpad
+Replaces: l3afpad
+Provides: l3afpad
+Filename: pool/main/l3afpad-remaster-2026-v0.5.deb
+Size: 233624
+MD5sum: a89c60eb1fcdf00fd684a83b97024a14
+SHA1: da2c57374b136910dfbf5f35c0fb4379823b6562
+SHA256: 2f4f44479857bfda6e2099445cd54bd7fd08ed31a10eb244be7a39da190412b1
+Section: editors
+Priority: optional
+Homepage: https://github.com/stevenhoneyman/l3afpad
+Description: Simple text editor forked from Leafpad
+ simple GTK+ text editor that emphasizes simplicity. As development
+ focuses on keeping weight down to a minimum, only the most essential features
+ are implemented in the editor. L3afpad is simple to use, is easily compiled,
+ requires few libraries, and starts up quickly.
+
 Package: path
 Version: 1.0
 Architecture: all
@@ -107,6 +219,30 @@ MD5sum: 8bc17ab5835942d2f29acc5c5c1d5dd4
 SHA1: 39e59dd0c7075381f154981492aca8c589e86582
 SHA256: a1843efffc06cd6d8a3f098b215d29b804fad5a4310b5c133bb463f9fb353aca
 Description: PATH utility - directory traversal tool
+
+Package: qemu-quickboot
+Version: 1.5
+Architecture: all
+Maintainer: GLITCH LINUX <info@glitchlinux.com>
+Installed-Size: 128
+Depends: bash (>= 4.0), qemu-system-x86 | qemu-system-arm, qemu-utils, qemu-system-gui, ovmf | qemu-efi-aarch64, yad, socat, usbutils, util-linux
+Recommends: xclip | wl-clipboard | xsel, x11-utils
+Filename: pool/main/qemu-quickboot-v1.5-1_all.deb
+Size: 24652
+MD5sum: 2a44fa4e95510adfd6054aa9e5b07591
+SHA1: d64bdbe5d205f56447a8683520a95e27896cc095
+SHA256: 631a18faf5ca02cb2707a0131fdcbcb4c6b98bd37fa2f8b95f871dc35a84d22f
+Section: utils
+Priority: optional
+Homepage: https://github.com/GlitchLinux/QEMU-QuickBoot
+Description: YAD-based GUI for rapid QEMU virtual machine deployment
+ QEMU-QuickBoot launches QEMU virtual machines from physical devices,
+ disk images, or ISO files via a small set of yad dialogs. Includes
+ a companion VM Session Settings panel for live USB hotplug, network
+ reconfiguration, storage hotplug, and VM power control over the
+ QEMU monitor socket.
+ .
+ Supports BIOS and UEFI boot with autodetected OVMF firmware.
 
 Package: qemu-quickboot
 Version: 1.6
@@ -133,6 +269,22 @@ Description: YAD-based GUI for rapid QEMU virtual machine deployment
  Supports BIOS and UEFI boot with autodetected OVMF firmware,
  plus an optional fully headless launch mode.
 
+Package: remasterglitch
+Version: 1.0-amd64
+Architecture: amd64
+Maintainer: Marcus <marcus@glitchlinux.com>
+Depends: python3, python3-tk, xorriso, squashfs-tools, cpio, lzma, curl, rsync, grub-efi-amd64-bin, grub2-common, mtools, dosfstools, util-linux
+Filename: pool/main/remasterglitch-1.0.deb
+Size: 15011520
+MD5sum: 7ef0ec90c355367f7c1195bd9565a3c8
+SHA1: 8ca2626ceb5fd022cfbeef47aedd811698e8ddae
+SHA256: 62025bb77f9b28fba436ab6381d3328a2a3061084ff28487e30b6bee49173b9c
+Homepage: https://github.com/GlitchLinux/RemasterGlitch
+Description: Live System Builder
+ RemasterGlitch is a PyQt5-based utility for building custom live ISO images
+ from your running Debian/Ubuntu system. This package includes bundled ISO
+ build files and all required dependencies for immediate use.
+
 Package: size
 Version: 1.0
 Architecture: all
@@ -156,52 +308,4 @@ MD5sum: 36dd7fba48e21383c24d41e842b7c648
 SHA1: a13ba95dd7798d4f2dc5935814514bed0b4b6914
 SHA256: 1dde17700eb70456dc8ce938969de856d00f02d5757324f64607f798d77c9f56
 Description: Video downloader with playlist support
-
-Package: cryptocloud
-Version: 0.2~beta1
-Architecture: all
-Maintainer: Glitch Linux Repository <repo@glitchlinux.com>
-Installed-Size: 452
-Depends: gocryptfs, fuse3, cryptsetup, e2fsprogs, util-linux, sudo, curl, ca-certificates, systemd, python3 (>= 3.9), python3-venv, python3-pip, apache2, ffmpeg, imagemagick, python3-pyqt5, python3-requests, fonts-noto-color-emoji, pkexec | policykit-1
-Recommends: certbot, python3-certbot-apache
-Filename: pool/main/cryptocloud-beta-v0.2-all.deb
-Size: 107380
-MD5sum: ef020683c01ee60ec0746366b5bb2140
-SHA1: 1c04d35b2c290c83ad9062e66a6442aabc0042cf
-SHA256: ff9c51a4f79b17aad6492c8f898c04f22734004a43717709a233d6a277fdbd08
-Section: utils
-Priority: optional
-Homepage: https://cryptocloud.space
-Description: encrypted media vaults with web and desktop app (beta)
- CryptoCloud stores photos, videos and files in individual LUKS2 vault
- images inside a gocryptfs master storage. It provides a mobile-friendly
- web app and a PyQt5 desktop app with a first-run wizard for offline use
- (local folder, external disk or loop device, reachable at
- http://cryptocloud.localhost) or as a web server backend under /var/www.
- .
- Start "CryptoCloud" from the menu after installing to run the setup wizard.
-Package: gdisk-v3.2
-Version: 3.2-0.1
-Architecture: amd64
-Maintainer: Glitch Linux Repository <repo@glitchlinux.com>
-Installed-Size: 41632
-Depends: libc6
-Recommends: grub2-common, git, python3, sudo
-Filename: pool/main/gdisk-v3.2_3.2-0.1_amd64.deb
-Size: 42543232
-MD5sum: ad13e452aad0463d6fc13cd7c0e4fab2
-SHA1: 831f03650b57909d8105b896dcb05a856981080e
-SHA256: 92395889db6584424b059510e384698e014002557494a6744f92ea81be2c2175
-Section: utils
-Priority: optional
-Homepage: https://github.com/GlitchLinux/Gdisk
-Description: Gdisk - GRUB2 multiboot device, image, system kit
- Gdisk is a GRUB2-centred multiboot USB/disk manager in the same space as
- Ventoy, GrubFM and Easy2Boot, built for ease of use. It installs CLI, ASCII
- and GUI installers plus a boot-setup tool and a GRUB2 patcher that can add
- Gdisk to the host system's boot menu (UEFI chainloader or BIOS configfile).
- .
- Installs to /usr/bin/gdisk-v3.2/ with convenience symlinks in /bin:
- gdisk-boot, gdisk-grub, gdisk-cli, gdisk-ascii and gdisk-gui. Launchers for
- the GUI and CLI installers are added to the applications menu.
 

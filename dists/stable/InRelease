@@ -4,37 +4,41 @@ Hash: SHA512
 Architectures: amd64 arm64 all
 Codename: glitch-custom
 Components: main
-Date: Fri, 20 Nov 2026 10:32:13 +0000
+Date: Sat, 21 Nov 2026 12:10:06 +0000
 Description: Custom Glitch Linux tools and utilities
 Label: Glitch Linux Custom Repository
 Origin: Glitch Linux
 Suite: stable
 Version: 1.0
 MD5Sum:
- 3621638f1c185cd1ada728ec5cc33840             8370 main/binary-all/Packages
- 1b84bb66ee670bef91da3fb70f730382             3658 main/binary-all/Packages.gz
+ a5ecad04415d16b83d46a419dc5b6861              247 Release
+ 1f924fb22f66bae1bd1effb1f47e5050            13358 main/binary-all/Packages
+ 425d422314f75e16d03ae126830be3f3             4951 main/binary-all/Packages.gz
 SHA1:
- 1263116dfcb6ea03fbd1e47cdde6dff72bb2d528             8370 main/binary-all/Packages
- 545dcd6b2e27a8ee3286301df11dca5f6012051f             3658 main/binary-all/Packages.gz
+ a642110529c46cab535364bd317db649b81d2ec9              247 Release
+ b617cd9091eb0a66acae016207a1de032f3e5e6b            13358 main/binary-all/Packages
+ affb53d13487b756468eb55482d5984be9fef1ef             4951 main/binary-all/Packages.gz
 SHA256:
- 0b61ae15b610a85b17898eda4fe19ef3822b3a5db0fabd070a102dc2f4f4d73b             8370 main/binary-all/Packages
- 93aecee2d37692be712b6f1e29c1ca3cf7225aa5e7cce0021bb4b841d1330a3e             3658 main/binary-all/Packages.gz
+ 58716b23b8709da996b91024d4983d975eef58066d60e65f90ada0236c7e1080              247 Release
+ 320be7db620d48d5dd6abec5a581ee3185709a0f40f0612bf8d5e9bbbeb21630            13358 main/binary-all/Packages
+ a30c6c8e4a95a1e4ef415b46bd5c69f82b3cde3b2ce951e876331a37cfeca1bb             4951 main/binary-all/Packages.gz
 SHA512:
- 0ce56be96a257441a74e1d6165bb1016701583dec17ff62720cf9438187553d7bab504118b65c562b77606963a3eee5d1a6325b1b508d701588267763c15633f             8370 main/binary-all/Packages
- fb16abcfc0f2395e95021720422eabfe57461f3a4df0da9a24273adeb219ad19ccd7672806478534ae5ddffd4855c4a353c1f5b1dc47f5539cfa12f31619c7cf             3658 main/binary-all/Packages.gz
+ 916ef164f3b1edc2d0426ef0e3e422a6d28496bde1c2ee26abdf349b74b48e551b9df7f449668e0f9c76face104bb124e8e63a348f3c8c74876e1651d741b08d              247 Release
+ b0281df3c055c69dd0b443347ebde21b640b17f219b527da049a95e4277a0d42fa7c4529b90d48921e2c3780885e5a72b5e2439df29cdf11df9e2b1c9d0a0c1c            13358 main/binary-all/Packages
+ 4a67e0fc986e317c622a96b01293480154a6ead8e518ede6160251e71b86184bcec671d376d97e188fdd8d3821f8a33a6caed364cc0bee5a204310b86bf0bd9a             4951 main/binary-all/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEW9hadtK0PCDB3eItOVeqb0u+KZwFAmsAIa4ACgkQOVeqb0u+
-KZydXw/+OqqHnA6xqpSjUBkSFYFdUe1Pv2QFA+BJL7E9nlAZgsZSdQsDyQb77Dnt
-WSC3zikODVG83W9MGsLy+TqalzAoe69fBcrMT0OrK4JXafwJyf5pSDSVaWhYT5X6
-47pNe11I15E60hL1l1ZkFeRAAZMZaeH12Aao5rrwcoNMFW/Li7VwGmxpcno0Q4OC
-QCCO99+eblI+v4lHhi2Wntl1AsjbqABZYU3G1QhHyPYY5KxUOn9XjQ+BDE6PGMFd
-71UXJxpglS2KQpqz2/OfALdhkWZ3n6oMOwoVDnI49WQRTdk32qhq1A9UXzZtVGu6
-BVDOR73CATOGnitqxki6RDq3AlfQ/2mElnZXQxjfBKI0vB2EksjXQH3DizJ5BGE9
-JX38JC0FhAxFuHp8u2y20pNViYgejJmxyoGnMbBsQATdwrNHAP1yl60npjf+H8R+
-98Bb1/oDea6CeQmKkzyDD5/RhECZzGyRNkclGabg/Yk8NsLPcgJbvnuCpxqdKjDj
-uMnFesoyQDFfLaaB+P+/B8F52GLN5SHjgt0UEP0RmcYh5c0n0Ds3grN9+NZUMZsu
-XxOOmFjC/dL66alt07HMlp0eJDDTiqNHZ6SyUHRgbgKg7hh9oz+E4DlL+5unYHnJ
-05YOXD5W8jwXEEeZ91neZHyRawxXEKy8zdYNzKTVpHYUOBCplQw=
-=q8MF
+iQIzBAEBCgAdFiEEW9hadtK0PCDB3eItOVeqb0u+KZwFAmsBiwoACgkQOVeqb0u+
+KZye5A/6A7PtdblVRoglsMIMZ8QQGKBhGGxE8CHC4uvff2tWQ7nKGp2bqkro9xHU
+cONJNyhvKscNGyWAD8YQQSzKs3L1VbthX2TZiyYDjR9byhY/DJpXieDzK5QlECUI
+gsmivDFKiYKj3SGEx9pDvjPM+dtQNZX/nBC/C6xpRFxVhQNFReidHEbC3m0sYB7X
+OC8CPkWeUSdXhZepICEPTShPArLnKODoPhA4P6HIroJ2vbxfWCURbS8IBaTphKNn
+4PorPlui6Ldt2paJc2y7cCeRjblVTX5P1w4HThxd1uf4Q/OxK+Lh3sUar3plD41Z
+HGLtvpr+eBvOmRK1PN6YjhGsiwoB8M3nf8xZhmqEcYLocRoRMfxIfTZZ1S8y+BIG
+BpUmI20ra0AKJjGHFHpYjobSUo3ZbNXJsM6zGTVXiGCHJHXB+9cODgZy0pkObeN0
+HZ0LkUUa7e37BatmG2BDuJ7WhJbomSOthyjXak0iJU+AMS0IZY9Q/VMvi88sMVPk
+rYWjEbJ3O5oQhNCjgLqhdrZ0vh0MHSroI9IihnOzdwf+vjYKkw+GUngamC7jOQC4
+mjDcKwz0WAeQAjPnvG45KFZKLlkXst35qJjYkDwJ+vMin6q6VdWVTdcvohRl3eP9
+7F5kR0l+B1TYAG496BjabrsHQo9PQxWqKxkcK7IkrRdnRbu7VrI=
+=DebK
 -----END PGP SIGNATURE-----

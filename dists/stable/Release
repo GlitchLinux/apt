@@ -1,21 +1,21 @@
 Architectures: amd64 arm64 all
 Codename: glitch-custom
 Components: main
-Date: Fri, 20 Nov 2026 10:32:13 +0000
+Date: Sun, 06 Dec 2026 00:43:41 +0000
 Description: Custom Glitch Linux tools and utilities
 Label: Glitch Linux Custom Repository
 Origin: Glitch Linux
 Suite: stable
 Version: 1.0
 MD5Sum:
- 3621638f1c185cd1ada728ec5cc33840             8370 main/binary-all/Packages
- 1b84bb66ee670bef91da3fb70f730382             3658 main/binary-all/Packages.gz
+ b7a4259affc144c4676384a07837a92a 13536 main/binary-all/Packages
+ b16bc59c58f14c26284fd434542d5abc 5023 main/binary-all/Packages.gz
 SHA1:
- 1263116dfcb6ea03fbd1e47cdde6dff72bb2d528             8370 main/binary-all/Packages
- 545dcd6b2e27a8ee3286301df11dca5f6012051f             3658 main/binary-all/Packages.gz
+ 489ae0cfbe7657406f3126f05eaecb7969852ff1 13536 main/binary-all/Packages
+ 76fd8c5340fd283af2a3226af4df278f295b4e99 5023 main/binary-all/Packages.gz
 SHA256:
- 0b61ae15b610a85b17898eda4fe19ef3822b3a5db0fabd070a102dc2f4f4d73b             8370 main/binary-all/Packages
- 93aecee2d37692be712b6f1e29c1ca3cf7225aa5e7cce0021bb4b841d1330a3e             3658 main/binary-all/Packages.gz
+ 0d9f704c545bf04f5b3061ab82646bb3b5e4c181e663207b0502d332b97ae324 13536 main/binary-all/Packages
+ e7868e063a48bc7605401063ac3b8c89c402447089cb001e3f8aa937738b0477 5023 main/binary-all/Packages.gz
 SHA512:
- 0ce56be96a257441a74e1d6165bb1016701583dec17ff62720cf9438187553d7bab504118b65c562b77606963a3eee5d1a6325b1b508d701588267763c15633f             8370 main/binary-all/Packages
- fb16abcfc0f2395e95021720422eabfe57461f3a4df0da9a24273adeb219ad19ccd7672806478534ae5ddffd4855c4a353c1f5b1dc47f5539cfa12f31619c7cf             3658 main/binary-all/Packages.gz
+ 1126a1d640ccf8a10bb8c580a8693bcf469d43b74818494ed3faf535682e65ad6fa04557c8d7d6cadabca57114e9e6627d5a4cf61ee56dd48a71f9ce6548df26 13536 main/binary-all/Packages
+ df29589c082b29cbef3c5b34e8b1f63eec889634c85c986f8960c923d1e37b477e0a9f413b485a182ed514ccdb1b5b3327bfc7c2c21ba08128850f7646b708a4 5023 main/binary-all/Packages.gz
