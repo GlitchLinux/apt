@@ -1,25 +1,25 @@
 Architectures: amd64 arm64 all
 Codename: glitch-custom
 Components: main
-Date: Sat, 26 Dec 2026 06:18:11 +0000
+Date: Sat, 26 Dec 2026 12:14:55 +0000
 Description: Custom Glitch Linux tools and utilities
 Label: Glitch Linux Custom Repository
 Origin: Glitch Linux
 Suite: stable
 Version: 1.0
 MD5Sum:
- f0f0837e102414159f77b2f088caf8b0              247 Release
- 3d0925579e94ca90c3bee330989c8649            13614 main/binary-all/Packages
- ea37c61520c800df0e1eef1695e21aad             5063 main/binary-all/Packages.gz
+ 01f1fd5278c7efeacca452dee05fbeaf              247 Release
+ 512a51616a70186cdba80e15008e16d6            14655 main/binary-all/Packages
+ 0c74ad9b5ef41aed6120f470645ec6b2             5452 main/binary-all/Packages.gz
 SHA1:
- 69d32c629acbb63211e9630d11a668578888837d              247 Release
- 16e57b25cb8bada4c0f4063a6000d2fa763d4b1f            13614 main/binary-all/Packages
- e286e7fd9fd5b85d7928a67db34c249fc03936ea             5063 main/binary-all/Packages.gz
+ 804d983426368c1626ce927f4678ab4a679de2dd              247 Release
+ 976860df0995ccfc8cf4ff2ca2e4cbd57f879c14            14655 main/binary-all/Packages
+ 2dec349684029c2307867ffe8a509d35dc9ffbe8             5452 main/binary-all/Packages.gz
 SHA256:
- bc878897ef23f793dfd37849bd9042a4d73c8aee3ed5ebf806ed5e56b9f3dbbd              247 Release
- 68db698dabebbf01dbd9a5668845ef85dead9302f2ed3a8a2b12e1866a98ae5d            13614 main/binary-all/Packages
- 766a6ddeac62c0299026651ee60c0880c353de860401e767e6d79ea814c50245             5063 main/binary-all/Packages.gz
+ 97a3fe1213a5175f7760aa4c4cd3379c625366e62731775128c1da34387abbaa              247 Release
+ 466ed82aa146229342df60b3530006b640692c0915c434412da9aad0ece005f0            14655 main/binary-all/Packages
+ 2ff9e1ec78c1366df962aaf9aad3af90adac910805bd121a600fccc3debc83fb             5452 main/binary-all/Packages.gz
 SHA512:
- 47b652a5cd0a23cdbf3660bc336f822b78f9b71df8477a8bded75bca94fae0a6f0f1cacf0518ec4254dc9b003b179302e9fec7b2f020c77367760c2cd1bd9480              247 Release
- 2b91a59a1b66074fa68934edb2f87b80d606a0a97e42fbdc3f8ff0267678f6c73695985a23a23edd26d023245844a102e2391d79c882fd94c8b3c248c1b2c37e            13614 main/binary-all/Packages
- a9bd95076ad123130d958e8fca2bbf1cd886fd46013efcb93f262be334d3cc87cbc9166d8e958cb313a813e4b7368401d9c14be48e8d7b54dd71f4ac24ab3ed6             5063 main/binary-all/Packages.gz
+ 175dd28c3da1da79f15d4527c3a77d73beacf3b2cb504266076d0be0851cd1f4a21ab5f39182394cf0e4649ca9d5b9472d52198f5b63fa83865e5d4a56cbfd59              247 Release
+ ed61473c6bd7d0603c1d43ea0a583aaebb2608c9a3ff6cd1b28ef14d39e7c7313030ca350386de83e41954b150ed89e17dca9c04723f3ccac16eaa4c90f50877            14655 main/binary-all/Packages
+ 77c5089499b2241cb261d53ad45e5681fadccfb71bf815cda9dcfb0edb8789da7c13c83a14ced7265e3cb4c7850ad580154a6dbcb9dc9d703fc5217951e73448             5452 main/binary-all/Packages.gz

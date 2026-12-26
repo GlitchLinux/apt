@@ -152,6 +152,29 @@ Description: Glitch Linux Live Boot Persistence Utility (PyQt5)
  Glitch Linux live boot media. Supports LUKS-encrypted and
  plain ext4 persistence partitions and loop images.
 
+Package: glitch-syswatch
+Version: 0.1.2+glitch4
+Architecture: all
+Maintainer: Glitch Linux <info@glitchlinux.com>
+Installed-Size: 240
+Depends: python3 (>= 3.11), python3-pyside6.qtcore, python3-pyside6.qtgui, python3-pyside6.qtwidgets, python3-pyside6.qtsvg, python3-pyside6.qtdbus, python3-psutil, ca-certificates, pciutils, fonts-dejavu-core
+Recommends: qt6-wayland
+Filename: pool/main/glitch-syswatch_0.1.2+glitch4_all.deb
+Size: 48172
+MD5sum: 155c1f5831acbc0e56bed7125e34d355
+SHA1: 668527461f76601644a28bef2cae726d2c188593
+SHA256: 1c2c3b3e53fcc0dc8915e3de2024a1dec51e70b3ee1ed557b270a69a88422f53
+Section: utils
+Priority: optional
+Homepage: https://glitchlinux.com
+Description: live system dashboard for Glitch Linux
+ Shows CPU, memory, GPU, network, disks and processes in a small or big
+ frameless dashboard, with a process manager, a tray icon and an optional
+ live KDE Plasma wallpaper.
+ .
+ Modified version of SysWatch by Luke Beslic, with Glitch Linux detection,
+ a Glitch color theme, Intel GPU monitoring and AMD GPU temperature.
+
 Package: glitchinstall
 Version: 1.0-amd64
 Architecture: amd64
