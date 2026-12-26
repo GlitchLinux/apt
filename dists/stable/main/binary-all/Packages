@@ -95,29 +95,32 @@ Description: Isolated non-persistent Firefox nightly launcher (PyQt5)
  and session management controls.
 
 Package: gdisk-v3.2
-Version: 3.2-0.2
+Version: 3.2.1-0.1
 Architecture: amd64
 Maintainer: Glitch Linux Repository <repo@glitchlinux.com>
-Installed-Size: 41632
+Installed-Size: 82824
 Depends: libc6, parted, dosfstools, rsync, binutils, xz-utils, fdisk, e2fsprogs, cryptsetup-bin, dmsetup, git, python3, sudo, tar, sed, grep, mount, util-linux, coreutils
 Recommends: grub2-common, grub-pc-bin, kpartx, ntfs-3g, exfatprogs
-Filename: pool/main/gdisk-v3.2_3.2-0.2_amd64.deb
-Size: 42543236
-MD5sum: 50aa0ab2f0ea6d994a2861a086bc7517
-SHA1: 4a77ed1f26be101825f3414b2675aa0abf7bbd8c
-SHA256: 1c78bcc22fba446f5e9f3605d68abbcc8d5a72d8bec1f86637832a4a3d4bbf1c
+Filename: pool/main/gdisk-v3.2_3.2.1-0.1_amd64.deb
+Size: 42248780
+MD5sum: 74ba58c0d58fb35ef96a39f6c89b86a6
+SHA1: 5b19077ca480c2686c082de6c9ef0f9e34185be1
+SHA256: 76661e3de9eba913f18d7c2d51e1373b1082f77155ca9115b5c50337d6338f59
 Section: utils
 Priority: optional
 Homepage: https://github.com/GlitchLinux/Gdisk
 Description: Gdisk - GRUB2 multiboot device, image, system kit
  Gdisk is a GRUB2-centred multiboot USB/disk manager in the same space as
- Ventoy, GrubFM and Easy2Boot, built for ease of use. It installs CLI, ASCII
- and GUI installers plus a boot-setup tool and a GRUB2 patcher that can add
- Gdisk to the host system's boot menu (UEFI chainloader or BIOS configfile).
+ Ventoy, GrubFM and Easy2Boot, built for ease of use.
  .
- Installs to /usr/bin/gdisk-v3.2/ with convenience symlinks in /bin:
- gdisk-boot, gdisk-grub, gdisk-cli, gdisk-ascii and gdisk-gui. Launchers for
- the GUI and CLI installers are added to the applications menu.
+ No USB stick needed: "sudo gdisk-grub install" adds Gdisk to the GRUB menu
+ of the installed Debian or Ubuntu system. Nothing is partitioned or
+ formatted. "gdisk-grub update" and "gdisk-grub remove" keep it current or
+ take it out again.
+ .
+ Also contains the CLI, ASCII and GUI installers for USB sticks and disks
+ and a boot-setup tool. Installs to /usr/bin/gdisk-v3.2/ with symlinks in
+ /bin: gdisk-grub, gdisk-boot, gdisk-cli, gdisk-ascii and gdisk-gui.
 
 Package: gfetch
 Version: 1.0
