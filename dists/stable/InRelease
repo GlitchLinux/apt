@@ -4,41 +4,41 @@ Hash: SHA512
 Architectures: amd64 arm64 all
 Codename: glitch-custom
 Components: main
-Date: Sat, 26 Dec 2026 04:50:06 +0000
+Date: Sat, 26 Dec 2026 06:18:11 +0000
 Description: Custom Glitch Linux tools and utilities
 Label: Glitch Linux Custom Repository
 Origin: Glitch Linux
 Suite: stable
 Version: 1.0
 MD5Sum:
- 8465d177ec269b4b5b162b467a409e65              247 Release
- 34962296285cc2daa23e6af87cd9b979            13614 main/binary-all/Packages
- de4e76ac668edad2e0c94c839142065c             5062 main/binary-all/Packages.gz
+ f0f0837e102414159f77b2f088caf8b0              247 Release
+ 3d0925579e94ca90c3bee330989c8649            13614 main/binary-all/Packages
+ ea37c61520c800df0e1eef1695e21aad             5063 main/binary-all/Packages.gz
 SHA1:
- 2131b307cce0343530af309c5aa4897d747c05e1              247 Release
- 9f2aac9566744033fa1461dfd6a033b9d1e37479            13614 main/binary-all/Packages
- 965e727b442b64612699434693bb3906e32eed94             5062 main/binary-all/Packages.gz
+ 69d32c629acbb63211e9630d11a668578888837d              247 Release
+ 16e57b25cb8bada4c0f4063a6000d2fa763d4b1f            13614 main/binary-all/Packages
+ e286e7fd9fd5b85d7928a67db34c249fc03936ea             5063 main/binary-all/Packages.gz
 SHA256:
- 3394e1e6c6472d7b4e6d31519ed3e8fb022eb4e22606035406feca6381e0cf0d              247 Release
- 4a5d8544fc9b5a91ae90b3facad513cb4d55d71268232360fa3926779705d294            13614 main/binary-all/Packages
- 879f07341a55e0c0d87a7c465b448babb3704d994e932b6d5d625e9122643613             5062 main/binary-all/Packages.gz
+ bc878897ef23f793dfd37849bd9042a4d73c8aee3ed5ebf806ed5e56b9f3dbbd              247 Release
+ 68db698dabebbf01dbd9a5668845ef85dead9302f2ed3a8a2b12e1866a98ae5d            13614 main/binary-all/Packages
+ 766a6ddeac62c0299026651ee60c0880c353de860401e767e6d79ea814c50245             5063 main/binary-all/Packages.gz
 SHA512:
- 45d0e0794249120243af8499250c1e6ab65d56cb1b28de0e082bfc63e5265818e3d6b0c9a325505ae2dc9bcd6e0e9d49629e6ec54004deffd0b1ae97b5530d3e              247 Release
- 56d64fa5cfc0a0f87306878b3f4eabbbf8b870fdb883b683a227e376e0b4aa214c19ca3f6d2cfc2a2099cb62e77c68dc71c223081bf4b8f4b9ff37aef037322e            13614 main/binary-all/Packages
- 6e656ee5275ff43fe6fa174ded740929de9f365922a492873ef808d6effef0d889dce44d9bcfc8a832110befed3896babf94c30e4e4aa2d3055f5e1b005e88ce             5062 main/binary-all/Packages.gz
+ 47b652a5cd0a23cdbf3660bc336f822b78f9b71df8477a8bded75bca94fae0a6f0f1cacf0518ec4254dc9b003b179302e9fec7b2f020c77367760c2cd1bd9480              247 Release
+ 2b91a59a1b66074fa68934edb2f87b80d606a0a97e42fbdc3f8ff0267678f6c73695985a23a23edd26d023245844a102e2391d79c882fd94c8b3c248c1b2c37e            13614 main/binary-all/Packages
+ a9bd95076ad123130d958e8fca2bbf1cd886fd46013efcb93f262be334d3cc87cbc9166d8e958cb313a813e4b7368401d9c14be48e8d7b54dd71f4ac24ab3ed6             5063 main/binary-all/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEW9hadtK0PCDB3eItOVeqb0u+KZwFAmsvR38ACgkQOVeqb0u+
-KZxvNhAAq83EgEx6rDYYS3MelD8EBWed4XkA36ytbn+VfrEB6ov5DnL2Z7uv1KiE
-EJLEvkcxZHcwk8tOk8MxLRo3DNX/2TNtPQnxZNxwzxQK2A2j0CzH9a9lP1v2TlA2
-uHUwVPZlEMWDorDPREL1AignyH+fK8fyRbpJbchdSOLaJ1vhL09XqF4wZIy7K9+5
-7doFq091uLmVFOUyFoRJ0+iLQH+zlTRyI6YmJhwBTEgwKV7Aqpmvyjkk1ybPjkpk
-wgVXkoCkhCYxzTwdm2EBi3Kx8L2m0gsU4HVxjvTnPeOHhlQgBexmTGsuPsUSSen6
-o14YPn9ri9cV1X1lrakPM2ka/gKFjdTfmugQVhUJVxivZzYaRMaIMxKo0kPGr5TA
-3IlZvsyNTZ3JLi+3x1ZY/eykudS1GI85M7BOcafu4gZfG2s1h4E/792SozAc61sd
-2cAKpRjazbe9/l78RwCYbquULZBVRItwiUN7fdYE2AIwFjorErB/4+P0bckTF215
-Xur8UCAcNOxz/HBFsBfj5V4QIFyq01R/+wK+zMI510q0SnOCG6SZ3ETUsSvtKkH+
-oIhlhu/2ncChWPY21sbVGkgPTKd7WrEJnaH3g/Cuv/l0nllPQvkvfi2CZdORffR7
-v1wQtbpxXenC3kMHe6k3DDdea/jTl9CK+ogPmJTpmKCYmFttBsw=
-=psQP
+iQIzBAEBCgAdFiEEW9hadtK0PCDB3eItOVeqb0u+KZwFAmsvXCQACgkQOVeqb0u+
+KZwyJA//eQipR6PW38QHHp7WMHSGHtT0vQWZpL2sOJpq5Q/0VodL48Yn/4hwD9Rs
+hRSoUkxvIyGoLNFnh5A0uW0h8dU89+CgPxs2FNPaocgldPZ2wsbKc8nFXSDwVbCK
+TK4eLGr0HzJqoSZRGWIUrtZCRkL/tO53PdBt42JcAY8K2sxarCAP2y+yQnrk4M2F
+vFFVqzoc3+LDszz18JVh2wmLO1Ujbrq6jFBdrMNM1npxAZC0ZZGmf1xNhJktODAM
+XVl9O6lWcXn3GDRC+8XFNb2W+WLq2D/9nM8J8/ZmlIEE+5bydnB67Jqv8PM40ymT
+05uCTHoliLey5pqYX+AsxTqySrkliEqOyckhBYbr4q1xlMn66qiH3oF6hur3orPo
+kDETbRiLGVYwEta5raXicA3QvhQ32dViBtd4T69ux3RW/EBsNrCNdtRBawCwBEub
+syOk2baO2uO/r0PrVDgFyHM5w10bIKj0Xa4/aBG7UptiPf/32F6m/k1IPbj/SsO3
+JTdbf1HPtLnbBp0ehAQQqOSBwJCqT8w+wQp2n9tmTR+6jyyJl+/vp2bKW2hiSVyp
+bHWLF+hxvGdpm++hKPQtuEbB5Yrn34YZg4XggdD79d4sZiOpiv708BqwuLsK5aq9
+hhmrVvptBPX2oo/9Zt+7V4fDW4tgDgg5YpdftZE2+UsRk/Oxz9w=
+=3y3D
 -----END PGP SIGNATURE-----

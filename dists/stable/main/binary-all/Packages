@@ -95,17 +95,17 @@ Description: Isolated non-persistent Firefox nightly launcher (PyQt5)
  and session management controls.
 
 Package: gdisk-v3.2
-Version: 3.2.1-0.1
+Version: 3.2.1-0.2
 Architecture: amd64
 Maintainer: Glitch Linux Repository <repo@glitchlinux.com>
 Installed-Size: 82824
 Depends: libc6, parted, dosfstools, rsync, binutils, xz-utils, fdisk, e2fsprogs, cryptsetup-bin, dmsetup, git, python3, sudo, tar, sed, grep, mount, util-linux, coreutils
 Recommends: grub2-common, grub-pc-bin, kpartx, ntfs-3g, exfatprogs
-Filename: pool/main/gdisk-v3.2_3.2.1-0.1_amd64.deb
-Size: 42248780
-MD5sum: 74ba58c0d58fb35ef96a39f6c89b86a6
-SHA1: 5b19077ca480c2686c082de6c9ef0f9e34185be1
-SHA256: 76661e3de9eba913f18d7c2d51e1373b1082f77155ca9115b5c50337d6338f59
+Filename: pool/main/gdisk-v3.2_3.2.1-0.2_amd64.deb
+Size: 42249780
+MD5sum: 58245ddaa551f8e9bc977cf87be6c6f5
+SHA1: 4d69c9b3799cd98bbc123aa9b49d4f5c2c59aa8b
+SHA256: 4f44cfde7abbf6b7af5b58708f0b1227925aca66b38f21e16f9d9fc8985034b3
 Section: utils
 Priority: optional
 Homepage: https://github.com/GlitchLinux/Gdisk
